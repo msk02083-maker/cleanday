@@ -1,0 +1,6 @@
+{
+  "name": "CleanDay",
+  "description": "프리미엄 가정방문 청소 전문 서비스 CleanDay",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
